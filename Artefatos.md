@@ -9,3 +9,5 @@
 * [Diagramas de Sequência](https://github.com/ESEGroup/IssuesAuthenticatorCoral/tree/master/artefatos/Diagramas%20de%20Sequ%C3%AAncias "Imagens dos diagramas de sequência")
 
 * [Manual do Usuário - Segunda Release](https://github.com/ESEGroup/IssuesAuthenticatorCoral/blob/master/artefatos/Manual%20do%20Usu%C3%A1rio.pdf "PDF Manual Usuário")
+
+* [Inspeções](https://github.com/ESEGroup/IssuesAuthenticatorCoral/tree/master/artefatos/VV%26T "Inspeções")
